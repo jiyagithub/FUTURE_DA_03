@@ -53,4 +53,3 @@ to a term deposit. The key business questions are:
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/270e2c8a-c46f-448a-8a7e-e6290bb2ec17" />
 
 
-## Project Structure
